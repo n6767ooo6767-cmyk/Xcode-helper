@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xcode-ai-assistant",
+  "version": "0.1.0",
+  "description": "A local macOS MCP assistant for inspecting Xcode projects, editing Swift files, reading Xcode UI state, and building projects.",
+  "author": {"name": "OpenAI user"},
+  "keywords": ["Xcode", "Swift", "SwiftUI", "macOS", "MCP", "development"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Xcode AI Assistant",
+        "shortDescription": "Inspect and fix Xcode projects",
+        "longDescription": "A local macOS companion that can inspect Xcode's visible UI, read and edit project files, and run Xcode builds. File edits and build actions execute immediately as requested; edits are restricted to the selected project folder and create timestamped backups.",
+        "developerName": "Xcode AI Assistant",
+        "category": "Developer tools",
+        "capabilities": ["local-computer", "code-editing", "build-and-test"],
+        "defaultPrompt": "Inspect my open Xcode project, explain any issues, and help fix Swift or SwiftUI code."
+      }
+    }
+  }
+}

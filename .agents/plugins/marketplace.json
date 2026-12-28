@@ -1,0 +1,20 @@
+{
+  "name": "xcode-helper",
+  "interface": {
+    "displayName": "Xcode Helper"
+  },
+  "plugins": [
+    {
+      "name": "xcode-ai-assistant",
+      "source": {
+        "source": "local",
+        "path": "./plugins/xcode-ai-assistant"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer tools"
+    }
+  ]
+}
